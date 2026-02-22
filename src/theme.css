@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+/* =========================
+   THEME TOKENS (Tailwind v4)
+   ========================= */
+
+@theme {
+    /* Core */
+    --color-background: #fffbff;
+    --color-foreground: #1c1b1e;
+
+    /* Surfaces */
+    --color-card: #fffbff;
+    --color-card-foreground: #1c1b1e;
+    --color-popover: #fffbff;
+    --color-popover-foreground: #1c1b1e;
+
+    /* Brand */
+    --color-primary: #644cb5;
+    --color-primary-foreground: #ffffff;
+
+    --color-secondary: #615b71;
+    --color-secondary-foreground: #1c1b1e;
+
+    /* UI */
+    --color-muted: #e6e0ec;
+    --color-muted-foreground: #48454e;
+
+    --color-accent: #f4eff4;
+    --color-accent-foreground: #313033;
+
+    --color-destructive: #ba1a1a;
+    --color-destructive-foreground: #ffffff;
+
+    --color-border: #e6e0ec;
+    --color-input: #e6e0ec;
+    --color-ring: #e7deff;
+
+    /* Radius */
+    --radius: 0.5rem;
+}
+
+/* =========================
+   DARK MODE
+   ========================= */
+
+.dark {
+    --color-background: #1c1b1e;
+    --color-foreground: #fffbff;
+
+    --color-card: #1c1b1e;
+    --color-card-foreground: #fffbff;
+
+    --color-popover: #1c1b1e;
+    --color-popover-foreground: #fffbff;
+
+    --color-primary: #8b7dff;
+    --color-primary-foreground: #ffffff;
+
+    --color-secondary: #938f99;
+    --color-secondary-foreground: #ffffff;
+
+    --color-muted: #2b2930;
+    --color-muted-foreground: #c9c5d0;
+
+    --color-accent: #2f2b36;
+    --color-accent-foreground: #ffffff;
+
+    --color-destructive: #ffb4ab;
+    --color-destructive-foreground: #690005;
+
+    --color-border: #2f2b36;
+    --color-input: #2f2b36;
+    --color-ring: #c4b5fd;
+}
+
+/* =========================
+   BASE STYLES
+   ========================= */
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+
+    body {
+        @apply bg-background text-foreground;
+    }
+}
