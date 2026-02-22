@@ -4,30 +4,30 @@ const demoData = {
     features: [
         {
             id: 1,
-            title: "ElevenLabs",
-            year: "2025",
-            imageTitle: "Voice Synthesis Integration",
+            title: "Website Development",
+            year: "High-Performance",
+            imageTitle: "Designed for Conversion",
             image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&q=80&w=800",
             description:
-                "Implemented cutting-edge voice AI to synthesize human-like speech for automated customer service, drastically reducing response time.",
+                "Fast, responsive, and SEO-optimized websites that build trust, rank higher on Google, and generate real leads for your business.",
         },
         {
             id: 2,
-            title: "MedAssist AI",
-            year: "2024",
-            imageTitle: "Healthcare Intake Automation",
+            title: "Google My Business",
+            year: "Local SEO",
+            imageTitle: "Dominate Local Search",
             image: "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=800",
             description:
-                "Built an intake automation system that cut admin time by 55% and improved patient onboarding efficiency by 38% across all clinics.",
+                "Profile setup, map rankings, and optimization to turn local searches into real calls, visits, and high-intent leads.",
         },
         {
             id: 3,
-            title: "AutoTag Pro",
-            year: "2023",
-            imageTitle: "Smart Image Tagging",
+            title: "Meta Ads Management",
+            year: "Lead Generation",
+            imageTitle: "High-Converting Campaigns",
             image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&q=80&w=800",
             description:
-                "Developed a scalable neural network model to automatically tag and organize millions of user-uploaded images flawlessly.",
+                "Data-driven Instagram & Facebook ad campaigns tailored to reach the right audience, maximize ROAS, and scale your sales profitably.",
         }
     ],
 };

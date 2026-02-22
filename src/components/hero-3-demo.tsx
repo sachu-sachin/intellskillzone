@@ -21,12 +21,12 @@ export const AnimatedHeroDemo = () => {
                     <AnimatedMarqueeHero
                         title={
                             <>
-                                Engage Audiences
+                                Dominate Local Search
                                 <br />
-                                with Stunning Media
+                                & Social Media
                             </>
                         }
-                        description="Boost Your Brand with High-Impact Short Videos from our expert content creators. Our team is ready to propel your business forward."
+                        description="Intell Skill Zone is Coimbatore's premier digital marketing agency. We build fast websites, optimize Google My Business profiles, and run high-converting Meta Ads to help your business scale."
                         ctaText="Get Started"
                         images={DEMO_IMAGES}
                     />

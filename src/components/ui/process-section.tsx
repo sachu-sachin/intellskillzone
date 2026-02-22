@@ -5,8 +5,8 @@ import { BackgroundGlow } from "@/components/ui/background-components";
 const PROCESS_STEPS = [
     {
         id: "1",
-        title: "Workflow Assessment",
-        description: "We begin by examining your existing workflows to identify where AI can deliver the greatest impact.",
+        title: "Strategy & Assessment",
+        description: "We audit your current online presence, identify gaps, and outline a data-driven strategy tailored to your business goals.",
         icon: Share2,
         stepLabel: "Step 1",
         containerClassName: "hover:shadow-[0_8px_40px_rgba(79,70,229,0.1)] bg-white/40 dark:bg-zinc-900/40",
@@ -14,8 +14,8 @@ const PROCESS_STEPS = [
     },
     {
         id: "2",
-        title: "Deploy with Confidence",
-        description: "Our team develops custom AI systems built around your goals, ensuring safe and reliable deployment.",
+        title: "Execution & Optimization",
+        description: "From building high-converting websites to launching optimized Meta Ads and GMB profiles, we execute with precision.",
         icon: Rocket,
         stepLabel: "Step 2",
         containerClassName: "hover:shadow-[0_8px_40px_rgba(79,70,229,0.1)] bg-white/40 dark:bg-zinc-900/40",
@@ -23,8 +23,8 @@ const PROCESS_STEPS = [
     },
     {
         id: "3",
-        title: "Ongoing Support",
-        description: "After deployment, we provide support and refine your AI systems to keep them performing at their best.",
+        title: "Growth & Scaling",
+        description: "We track performance continuously, A/B test variations, and scale your campaigns to maximize your Return on Ad Spend.",
         icon: HeadphonesIcon,
         stepLabel: "Step 3",
         containerClassName: "hover:shadow-[0_8px_40px_rgba(168,85,247,0.1)] bg-linear-to-br from-white/40 to-pink-50/30 dark:from-zinc-900/40 dark:to-pink-900/10",
@@ -93,22 +93,22 @@ export function ProcessSection() {
                     <div className="flex flex-wrap justify-center items-center gap-12 sm:gap-20 border-t border-zinc-200 dark:border-zinc-800 pt-12">
 
                         <div className="flex flex-col items-center text-center space-y-1">
+                            <span className="text-3xl font-bold text-indigo-900 dark:text-indigo-400">250+</span>
+                            <span className="text-sm font-medium text-muted-foreground">Local Businesses Grown</span>
+                        </div>
+
+                        <div className="h-12 w-px bg-zinc-200 dark:bg-zinc-800 hidden sm:block"></div>
+
+                        <div className="flex flex-col items-center text-center space-y-1">
                             <span className="text-3xl font-bold text-indigo-900 dark:text-indigo-400">10k+</span>
-                            <span className="text-sm font-medium text-muted-foreground">Happy users</span>
+                            <span className="text-sm font-medium text-muted-foreground">Total Leads Generated</span>
                         </div>
 
                         <div className="h-12 w-px bg-zinc-200 dark:bg-zinc-800 hidden sm:block"></div>
 
                         <div className="flex flex-col items-center text-center space-y-1">
-                            <span className="text-3xl font-bold text-indigo-900 dark:text-indigo-400">250k+</span>
-                            <span className="text-sm font-medium text-muted-foreground">Total hrs saved</span>
-                        </div>
-
-                        <div className="h-12 w-px bg-zinc-200 dark:bg-zinc-800 hidden sm:block"></div>
-
-                        <div className="flex flex-col items-center text-center space-y-1">
-                            <span className="text-3xl font-bold text-indigo-900 dark:text-indigo-400">4.8</span>
-                            <span className="text-sm font-medium text-muted-foreground">Average Rating</span>
+                            <span className="text-3xl font-bold text-indigo-900 dark:text-indigo-400">4.9</span>
+                            <span className="text-sm font-medium text-muted-foreground">Average Client Rating</span>
                         </div>
 
                     </div>

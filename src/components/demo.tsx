@@ -13,7 +13,7 @@ export function NavBarDemo() {
     const logo = (
         <a href="#home" className="flex items-center gap-2 font-bold text-foreground hover:opacity-80 transition-opacity cursor-pointer">
             <span className="text-indigo-600 dark:text-indigo-400 text-2xl font-extrabold">&hearts;</span>
-            <span className="hidden md:inline">IntelZone</span>
+            <span className="hidden md:inline tracking-tight">Intell Skill Zone</span>
         </a>
     )
 

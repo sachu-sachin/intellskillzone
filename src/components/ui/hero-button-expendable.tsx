@@ -80,7 +80,7 @@ export default function Hero() {
                             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
                             <span className="relative inline-flex rounded-full h-2 w-2 bg-blue-600 shadow-sm shadow-blue-500/50"></span>
                         </span>
-                        Your Partner in Digital Success
+                        Google My Business & Meta Ads Experts
                     </motion.div>
 
                     <motion.h1
@@ -89,9 +89,9 @@ export default function Hero() {
                         transition={{ duration: 0.6, delay: 0.1 }}
                         className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 max-w-4xl"
                     >
-                        Grow Your Business With  <br className="hidden sm:block" />
+                        Grow Your Business With <br className="hidden sm:block" />
                         <span className="text-transparent bg-clip-text bg-linear-to-br from-blue-600 to-indigo-600 dark:from-blue-400 dark:to-indigo-400">
-                            Digital Marketing.
+                            Intell Skill Zone.
                         </span>
                     </motion.h1>
 
@@ -101,7 +101,7 @@ export default function Hero() {
                         transition={{ duration: 0.6, delay: 0.2 }}
                         className="text-base sm:text-lg md:text-xl text-zinc-600 dark:text-zinc-400 max-w-2xl px-4 leading-relaxed"
                     >
-                        We help businesses harness the power of digital marketing to grow smarter, scale faster, and stand out boldly through data-driven strategies, creative campaigns, and high-impact online solutions.
+                        We design high-performance websites and run data-driven Meta Ads and Local SEO (GMB) campaigns that convert visitors into paying customers. Rank better, get more leads, and scale faster.
                     </motion.p>
 
                     <AnimatePresence initial={false}>
@@ -191,7 +191,7 @@ export default function Hero() {
                                             Ready to scale?
                                         </h2>
                                         <p className="text-blue-100 text-lg max-w-md">
-                                            Join 4,000+ forward-thinking companies building the future with Nexus.
+                                            Join forward-thinking companies dominating local search and expanding their online presence with Intell Skill Zone.
                                         </p>
                                     </div>
 
@@ -201,9 +201,9 @@ export default function Hero() {
                                                 <BarChart3 className="w-6 h-6 text-blue-200" />
                                             </div>
                                             <div>
-                                                <h3 className="font-semibold text-lg">Analytics First</h3>
+                                                <h3 className="font-semibold text-lg">Results Driven</h3>
                                                 <p className="text-blue-100/80 text-sm leading-relaxed mt-1">
-                                                    Real-time insights embedded directly into your deployment workflow.
+                                                    We focus on generating real calls, visits, and high-quality leads over vanity metrics.
                                                 </p>
                                             </div>
                                         </div>
@@ -212,9 +212,9 @@ export default function Hero() {
                                                 <Globe2 className="w-6 h-6 text-blue-200" />
                                             </div>
                                             <div>
-                                                <h3 className="font-semibold text-lg">Global Edge</h3>
+                                                <h3 className="font-semibold text-lg">Local SEO Experts</h3>
                                                 <p className="text-blue-100/80 text-sm leading-relaxed mt-1">
-                                                    Deploy to 35+ regions instantly with our automated edge network.
+                                                    Proven strategies to get your business ranking in the Google Maps Local Pack.
                                                 </p>
                                             </div>
                                         </div>
@@ -223,15 +223,15 @@ export default function Hero() {
                                     <div className="mt-auto pt-8 border-t border-white/20">
                                         <figure>
                                             <blockquote className="text-xl font-medium leading-relaxed mb-6">
-                                                "Nexus transformed how we ship software. We went from weekly releases to daily deployments with zero downtime."
+                                                "Intell Skill Zone optimized our Google My Business and redesigned our site. Our local leads skyrocketed within the first two months!"
                                             </blockquote>
                                             <figcaption className="flex items-center gap-4">
                                                 <div className="h-12 w-12 rounded-full bg-linear-to-tr from-orange-400 to-pink-500 flex items-center justify-center text-lg font-bold text-white">
-                                                    ER
+                                                    RG
                                                 </div>
                                                 <div>
-                                                    <div className="font-semibold">Elena Rodriguez</div>
-                                                    <div className="text-sm text-blue-200">VP of Engineering, Chrono</div>
+                                                    <div className="font-semibold">Rahul G.</div>
+                                                    <div className="text-sm text-blue-200">Local Business Owner</div>
                                                 </div>
                                             </figcaption>
                                         </figure>

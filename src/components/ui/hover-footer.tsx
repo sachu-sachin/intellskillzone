@@ -171,17 +171,17 @@ export default function HoverFooter() {
     const contactInfo = [
         {
             icon: <Mail size={18} className="text-indigo-500 dark:text-indigo-400" />,
-            text: "hello@intelzone.com",
-            href: "mailto:hello@intelzone.com",
+            text: "contact@intellskillzone.com",
+            href: "mailto:contact@intellskillzone.com",
         },
         {
             icon: <Phone size={18} className="text-indigo-500 dark:text-indigo-400" />,
-            text: "+1 800 123 4567",
-            href: "tel:+18001234567",
+            text: "+91 96291 75606",
+            href: "tel:+919629175606",
         },
         {
             icon: <MapPin size={18} className="text-indigo-500 dark:text-indigo-400" />,
-            text: "San Francisco, CA",
+            text: "Coimbatore, India",
         },
     ];
 
@@ -205,10 +205,10 @@ export default function HoverFooter() {
                                 <span className="text-indigo-600 dark:text-indigo-400 text-3xl font-extrabold">
                                     &hearts;
                                 </span>
-                                <span className="text-foreground text-3xl font-bold">IntelZone</span>
+                                <span className="text-foreground text-3xl font-bold tracking-tighter">Intell Skill Zone</span>
                             </div>
                             <p className="text-sm leading-relaxed text-muted-foreground">
-                                Cutting edge AI solutions to scale, automate, and dominate your workflows.
+                                High-Performance Websites & Data-Driven Digital Marketing that scales your business and dominates local search.
                             </p>
                         </div>
 
@@ -283,14 +283,14 @@ export default function HoverFooter() {
 
                         {/* Copyright */}
                         <p className="text-center md:text-left">
-                            &copy; {new Date().getFullYear()} IntelZone. All rights reserved.
+                            &copy; {new Date().getFullYear()} Intell Skill Zone. All rights reserved.
                         </p>
                     </div>
                 </div>
 
                 {/* Text hover effect */}
-                <div className="lg:flex hidden h-[30rem] -mt-52 mb-0">
-                    <TextHoverEffect text="IntelZone" className="z-10" />
+                <div className="lg:flex hidden h-120 -mt-52 mb-0 overflow-hidden">
+                    <TextHoverEffect text="IntellSkillZone" className="z-10" />
                 </div>
             </BackgroundGlow>
         </footer>
