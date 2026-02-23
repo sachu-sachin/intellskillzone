@@ -61,7 +61,7 @@ export const AnimatedMarqueeHero: React.FC<AnimatedMarqueeHeroProps> = ({
                     >
                         <div className="h-px bg-zinc-200 dark:bg-zinc-800 flex-1 hidden sm:block"></div>
                         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 leading-tight">
-                            Process Is Performance
+                            {title}
                         </h2>
                         <div className="h-px bg-zinc-200 dark:bg-zinc-800 flex-1 hidden sm:block"></div>
                     </motion.div>
@@ -73,7 +73,7 @@ export const AnimatedMarqueeHero: React.FC<AnimatedMarqueeHeroProps> = ({
                         transition={{ delay: 0.5 }}
                         className="text-muted-foreground pt-2 max-w-2xl text-sm sm:text-base leading-relaxed"
                     >
-                        Strategic, AI-driven steps built to grow your business faster, smarter, and stronger with measurable results
+                        {description}
                     </motion.p>
                 </div>
 

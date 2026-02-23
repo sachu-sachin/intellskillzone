@@ -1,0 +1,39 @@
+﻿[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 3 modules transformed.
+node.exe : [31mΓ£ù[39m Build failed in 39ms
+At E:\nodejs\npx.ps1:29 char:3
++   & $NODE_EXE $NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([ 
+   31mΓ£ù[39m Build failed in 39ms:String) []  
+  , RemoteException
+    + FullyQualifiedErrorId : NativeCommandErro 
+   r
+ 
+[31merror during build:
+[31m[@tailwindcss/vite:generate:build] Missing 
+opening {[31m
+file: [36mL:/intelskillzone/website/intellskill
+zone/src/index.css[31m
+    at Se (file:///L:/intelskillzone/website/int
+ellskillzone/node_modules/tailwindcss/dist/chunk
+-O3SHLFNR.mjs:1:3079)
+    at vf (file:///L:/intelskillzone/website/int
+ellskillzone/node_modules/tailwindcss/dist/chunk
+-O3SHLFNR.mjs:38:1384)
+    at uu (file:///L:/intelskillzone/website/int
+ellskillzone/node_modules/@tailwindcss/node/dist
+/index.mjs:10:3464)
+    at B.generate (file:///L:/intelskillzone/web
+site/intellskillzone/node_modules/@tailwindcss/v
+ite/dist/index.mjs:1:5055)
+    at Object.handler (file:///L:/intelskillzone
+/website/intellskillzone/node_modules/@tailwindc
+ss/vite/dist/index.mjs:1:3776)
+    at Object.handler (file:///L:/intelskillzone
+/website/intellskillzone/node_modules/vite/dist/
+node/chunks/config.js:33730:13)
+    at file:///L:/intelskillzone/website/intells
+killzone/node_modules/rollup/dist/es/shared/node
+-entry.js:22571:40[39m

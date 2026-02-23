@@ -1,0 +1,9 @@
+﻿src/components/ui/animated-beam.tsx(3,10): error TS1484: 'RefObject' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ui/animated-list.tsx(2,3): error TS1484: 'ComponentPropsWithoutRef' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ui/animated-list.tsx(7,35): error TS1484: 'MotionProps' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ui/bento-grid.tsx(1,10): error TS1484: 'ComponentPropsWithoutRef' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ui/bento-grid.tsx(1,36): error TS1484: 'ReactNode' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/ui/hero-3.tsx(22,5): error TS6133: 'title' is declared but its value is never read.
+src/components/ui/hero-3.tsx(23,5): error TS6133: 'description' is declared but its value is never read.
+src/components/ui/hover-footer.tsx(2,8): error TS6133: 'React' is declared but its value is never read.
+src/components/ui/marquee.tsx(1,10): error TS1484: 'ComponentPropsWithoutRef' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
